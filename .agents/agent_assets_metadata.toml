@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "CjmuL6xUp3Bo9wqcGLa4J"
+uri = "file://artifacts/voltrix/public/images/hero.png"
+type = "image"
+title = "Hero urban electric motorcycle"
+
+[[generated]]
+id = "CMdFpuUo4Y5lzi_IuOwOP"
+uri = "file://artifacts/voltrix/public/images/product-scooter.png"
+type = "image"
+title = "Sleek electric scooter"
+
+[[generated]]
+id = "qrEwO4miwr1GObAEZatNy"
+uri = "file://artifacts/voltrix/public/images/product-moto.png"
+type = "image"
+title = "Modern electric motorcycle"
+
+[[generated]]
+id = "Zlxtt1I0c7Oq3t7X1qPLW"
+uri = "file://artifacts/voltrix/public/images/product-bike.png"
+type = "image"
+title = "Electric delivery cargo bike"
+
+[[generated]]
+id = "CHudHQE41CfF7v9J8ynqX"
+uri = "file://artifacts/voltrix/public/images/avatar-1.png"
+type = "image"
+title = "Brazilian delivery rider portrait"
+
+[[generated]]
+id = "K8mGg-U_v5mM0xd03x2QQ"
+uri = "file://artifacts/voltrix/public/images/avatar-2.png"
+type = "image"
+title = "Brazilian female pet shop owner"
+
+[[generated]]
+id = "cnj2zVP38u4hOnEs8Ynj8"
+uri = "file://artifacts/voltrix/public/images/avatar-3.png"
+type = "image"
+title = "Brazilian male fleet manager"
