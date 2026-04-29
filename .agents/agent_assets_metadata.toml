@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "CjmuL6xUp3Bo9wqcGLa4J"
@@ -42,3 +41,9 @@ id = "cnj2zVP38u4hOnEs8Ynj8"
 uri = "file://artifacts/voltrix/public/images/avatar-3.png"
 type = "image"
 title = "Brazilian male fleet manager"
+
+[[outputs]]
+id = "g5Nzyt1e0i5KDFWmQZwqm"
+uri = "file://voltrix-site.tar.gz"
+type = "unspecified"
+title = "Voltrix - Site Estático (HTML/CSS/JS)"
